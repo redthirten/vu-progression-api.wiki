@@ -9,7 +9,7 @@ This wiki page covers information regarding the ***public master server*** that 
 
 # How to Join & Enable
 
-To be included in public Global Progression, you first need to obtain a Global Progression *token* that is *unique* to each server you own.
+To have your server included in public Global Progression, you first need to obtain a Global Progression *token* that is *unique* to each server you own.
 
 > [!IMPORTANT]
 > Due to this being a fairly new system, there is not currently an automated way to apply for your required token. This will hopefully be added soon.\
@@ -31,18 +31,43 @@ GlobalProgression = {
 },
 ```
 
+If you would like to advertise that your server supports Global Progression in the server list, open `mod.json` and change the "Tags" line to this:
+```json
+"Tags": ["global-progression"]
+```
+
 Restart your server if it is running, and check the startup logs to ensure the mod successfully connects to the Global Progression API. If there are any issues, they will printed to the logs as well.
 
 > [!WARNING]
-> Your issued token must always be paired with the server it is associated with. This is verified via your server's GUID. Regenerating your server's VU key will change this GUID and break your API connection. Please avoid doing this! If you must, you can reach out to me with your token and new GUID, and I will update it.
+> Your issued token must always be paired with the server it is associated with. This is verified via your server's GUID. Regenerating your server's VU key may change this GUID and break your API connection. Please avoid doing this! If you must, you can reach out to me with your token and new GUID, and I will update it.
 
 # Rules
+
+If you are provided a Global Progression token, this means your server is a *trusted server* and is expected to abide by the following rules.
+
+These rules exist solely to protect the integrity of player progression data, ensuring fairness and consistency across the servers they play on. Having your server included in public Global Progression is a privilege, and access can be permanently revoked at any time if these rules are not followed. Luckily, these rules are not hard to follow 😉
+
+1. **Do not** modify the vu-progression mod's code **in any way** (except config files; see [FAQ](#faq)).
+2. **Do not** modify your `mod.db` file.
+3. **Do not** attempt to manually modify the progression data of any player in the Global Progression database in any way.
+4. If you are running **fun-bots** on your server, do not adjust their difficulty in a way that would allow players to earn a higher than average score (if unsure, the default settings of fun-bots are safe).
+5. For the time being, please do not share the Global Progression URL endpoint with anyone. I would like to reduce the chances of it being attacked by any bad actors in the community.
+
+> [!NOTE]
+> Unless leaderboards are introduced in the future, this mod is purely for players to have fun earning/unlocking gear. Therefore, if a player wants to cheat and boost their own score, that's their own prerogative, and we will not be policing it.
 
 # FAQ
 
 <details>
-  <summary>Click to Reveal This Text</summary>
+  <summary>Progression is too slow/grindy. Can I increase XP gain on my server?</summary>
+  No, but this issue can still be solved! Instead of increasing XP gain, you can just make things easier to unlock by lowering the XP/kill requirements in the progression configs located at <code>ext/shared/Progression/</code> (this will not break the rules). We do not care if gear unlocks at lower XP values on your server (though you may want to advertise this to your players in your server title). We just want to ensure XP & kills are <b>earned</b> consistently from server to server so the data in the database is normalized and the source of 'truth'.
+</details>
+
+<details>
+  <summary>Progression is too slow/grindy. Can I increase XP gain on my server?</summary>
   This is the content that will be hidden until you click the summary above [1].
 </details>
 
 # Player Info
+
+TODO
