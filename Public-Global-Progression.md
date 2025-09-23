@@ -47,7 +47,7 @@ If you are provided a Global Progression token, this means your server is a *tru
 
 These rules exist solely to protect the integrity of player progression data, ensuring fairness and consistency across the servers they play on. Having your server included in public Global Progression is a privilege, and access can be permanently revoked at any time if these rules are not followed. Luckily, these rules are not hard to follow 😉
 
-1. **Do not** modify the vu-progression mod's code **in any way** (except config files; see [FAQ](#faq)).
+1. **Do not** modify the vu-progression mod's code **in any way** (except config files; see [FAQ](#faq) for details).
 2. **Do not** modify your `mod.db` file.
 3. **Do not** attempt to manually modify the progression data of any player in the Global Progression database in any way.
 4. If you are running **fun-bots** on your server, do not adjust their difficulty in a way that would allow players to earn a higher than average score (if unsure, the default settings of fun-bots are safe).
@@ -64,8 +64,33 @@ These rules exist solely to protect the integrity of player progression data, en
 </details>
 
 <details>
-  <summary>Progression is too slow/grindy. Can I increase XP gain on my server?</summary>
-  This is the content that will be hidden until you click the summary above [1].
+  <summary>Will all my players' existing local progression be reset if I join Global Progression?</summary>
+  TODO
+</details>
+
+<details>
+  <summary>What happens if the public master server goes down?</summary>
+  TODO
+</details>
+
+<details>
+  <summary>Will I lose access to my players' progression data if I lose access to Global Progression?</summary>
+  TODO
+</details>
+
+<details>
+  <summary>Who has access to the player progression data?</summary>
+  Only trusted server owners who have been vetted may read and write progression data. Currently, the only data that is public facing is the number of servers and players participating in Global Progression.
+</details>
+
+<details>
+  <summary>Can we have special events (like double XP weekends)?</summary>
+  TODO
+</details>
+
+<details>
+  <summary>Would it be possible for a website or bot to access the global progression data?</summary>
+  TODO
 </details>
 
 # Player Info
