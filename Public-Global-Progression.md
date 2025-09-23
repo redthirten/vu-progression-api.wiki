@@ -64,7 +64,7 @@ These rules exist solely to protect the integrity of player progression data, en
 </details>
 
 <details>
-  <summary>Will all my players' existing local progression be reset if I join Global Progression?</summary>
+  <summary>Will all my players' existing local progression on my server be reset if I join Global Progression?</summary>
   TODO
 </details>
 
@@ -80,7 +80,7 @@ These rules exist solely to protect the integrity of player progression data, en
 
 <details>
   <summary>Who has access to the player progression data?</summary>
-  Only trusted server owners who have been vetted may read and write progression data. Currently, the only data that is public facing is the number of servers and players participating in Global Progression.
+  Only trusted server owners who have been vetted may read and write progression data. Currently, the only data that is public facing to read is the number of servers and players participating in Global Progression.
 </details>
 
 <details>
@@ -89,7 +89,7 @@ These rules exist solely to protect the integrity of player progression data, en
 </details>
 
 <details>
-  <summary>Would it be possible for a website or bot to access the global progression data?</summary>
+  <summary>Would it be possible for a website or bot to display the global progression data?</summary>
   TODO
 </details>
 
