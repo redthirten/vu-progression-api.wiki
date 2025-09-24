@@ -111,4 +111,7 @@ I will try to reach out to server owners via their preferred contact method with
 
 # 👤 Player Info
 
-TODO
+If you would like your Global Progression reset, or if you have an issue with your progression, please join the Venice Unleashed [Discord server](https://discord.gg/dpJwaVZ) and privately message **Red-Thirten** with your screen name and proof of account ownership. Hopefully this can somehow be more automated in the future.
+
+> [!NOTE]
+> The only thing that is guaranteed to be consistent from server to server is your XP, kills, and vehicle score. Requirements for unlocks ***may be changed by server owners***, meaning you may have a piece of gear unlocked on one server but not the other.
