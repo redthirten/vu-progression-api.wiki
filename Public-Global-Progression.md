@@ -1,4 +1,4 @@
-# Overview
+# 📖 Overview
 
 Global Progression is a way for all servers running the [vu-progression](https://github.com/thysw95/vu-progression) mod to share player progression data with each other and keep this data synced.
 
@@ -7,7 +7,7 @@ This wiki page covers information regarding the ***public master server*** that 
 - **If you are a server owner**, and you would like your server to be included in public Global Progression, please continue reading!
 - **If you are a player**, and you play on public progression servers, more info can be found under [Player Info](#player-info).
 
-# How to Join & Enable
+# 🔑 How to Join & Enable
 
 To have your server included in public Global Progression, you first need to obtain a Global Progression *token* that is *unique* to each server you own.
 
@@ -41,7 +41,7 @@ Restart your server if it is running, and check the startup logs to ensure the m
 > [!WARNING]
 > Your issued token must always be paired with the server it is associated with. This is verified via your server's GUID. Regenerating your server's VU key may change this GUID and break your API connection. Please avoid doing this! If you must, you can reach out to me with your token and new GUID, and I will update it.
 
-# Rules
+# 📜 Rules
 
 If you are provided a Global Progression token, this means your server is a *trusted server* and is expected to abide by the following rules.
 
@@ -56,7 +56,7 @@ These rules exist solely to protect the integrity of player progression data, en
 > [!NOTE]
 > Unless leaderboards are introduced in the future, this mod is purely for players to have fun earning/unlocking gear. Therefore, if a player wants to cheat and boost their own score, that's their own prerogative, and we will not be policing it.
 
-# FAQ
+# ❓ FAQ
 
 <details>
   <summary>Progression is too slow/grindy. Can I increase XP gain on my server?</summary>
@@ -65,7 +65,7 @@ These rules exist solely to protect the integrity of player progression data, en
 
 <details>
   <summary>Will all my players' existing local progression on my server be reset if I join Global Progression?</summary>
-  TODO
+  No! (sort of) If a player joins your server and they do not have a record in the Global Progression database, the mod will default to their 
 </details>
 
 <details>
@@ -85,14 +85,19 @@ These rules exist solely to protect the integrity of player progression data, en
 
 <details>
   <summary>Can we have special events (like double XP weekends)?</summary>
-  TODO
+  Sure! While nothing is planned at the moment, this is certainly possible. However, we should probably get all server owners on board with this idea and agree on the best time to do this since it would affect all servers globally.
 </details>
 
 <details>
   <summary>Would it be possible for a website or bot to display the global progression data?</summary>
-  TODO
+  Yes. While a website or bot has not been made yet, I would love to see one developed! It would simply access the master server's API just like the mod does. If you would like to develop something like this, please feel free to reach out for details.
 </details>
 
-# Player Info
+<details>
+  <summary>Am I allowed to host my own private Global Progression master server?</summary>
+  Yes, you may, but ideally, it would benefit players most if they had the freedom to join any server with progression and pick up where they left off. This is only possible if there is one collection of progression data.
+</details>
+
+# 👤 Player Info
 
 TODO
