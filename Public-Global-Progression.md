@@ -60,42 +60,53 @@ These rules exist solely to protect the integrity of player progression data, en
 
 <details>
   <summary>Progression is too slow/grindy. Can I increase XP gain on my server?</summary>
-  No, but this issue can still be solved! Instead of increasing XP gain, you can just make things easier to unlock by lowering the XP/kill requirements in the progression configs located at <code>ext/shared/Progression/</code> (this will not break the rules). We do not care if gear unlocks at lower XP values on your server (though you may want to advertise this to your players in your server title). We just want to ensure XP & kills are <b>earned</b> consistently from server to server so the data in the database is normalized and the source of 'truth'.
+
+> No, but this issue can still be solved! Instead of increasing XP gain, you can just make things easier to unlock by lowering the XP/kill requirements in the progression configs located at `ext/shared/Progression/` (this will not break the rules). We do not care if gear unlocks at lower XP values on your server (though you may want to make your players aware of this in your server title). We just want to ensure XP & kills are *earned* consistently from server to server so the data in the database is normalized.
 </details>
 
 <details>
   <summary>Will all my players' existing local progression on my server be reset if I join Global Progression?</summary>
-  No! (sort of) If a player joins your server and they do not have a record in the Global Progression database, the mod will default to their 
+
+> No! (sort of) If a player joins your server and they do not have a record in the Global Progression database, the mod will default to loading their progression that is local to your server. Subsequently, when their progression saved, it will be added to the Global Progression database. However, if a player joins your server and their Global Progression data is farther ahead than your local progression data, your local data for that player will be discarded in favor of the more progressed data.
 </details>
 
 <details>
   <summary>What happens if the public master server goes down?</summary>
-  TODO
+
+> The master server may go down from time to time for maintenance or other reasons. If this happens, players who join your server will not be able to load their Global Progression data directly. <b>However</b>, the mod will default to loading local progression data (located on your server) for that player, which will be up-to-date relative to when they joined your server last.\
+For example, let's say a player joins Server A and leaves with 100 XP. Then, they join Server B and leave with 200 XP. If the master server goes down and they join Server A again, they will only have 100 XP. When the outage is over, the server with the highest local XP for that player will be saved to Global Progression, but only if the player rejoins that specific server.\
+\
+I will try to reach out to server owners via their preferred contact method with notice of any significant planned downtime.
 </details>
 
 <details>
-  <summary>Will I lose access to my players' progression data if I lose access to Global Progression?</summary>
-  TODO
+  <summary>Will I lose access to my players' progression data if I were to lose access to Global Progression?</summary>
+
+> No. Progression data is saved to both Global Progression and your server's local database simultaneously in an effort to have a backup plan against outages. If access is lost, the mod is able to continue working normally with existing player data that is local to the server, but it would not be able to sync data of a player who plays on servers other than your own.
 </details>
 
 <details>
   <summary>Who has access to the player progression data?</summary>
-  Only trusted server owners who have been vetted may read and write progression data. Currently, the only data that is public facing to read is the number of servers and players participating in Global Progression.
+
+> Only trusted server owners who have been vetted may read and write progression data. Currently, the only data that is public facing to read is the number of servers and players participating in Global Progression.
 </details>
 
 <details>
   <summary>Can we have special events (like double XP weekends)?</summary>
-  Sure! While nothing is planned at the moment, this is certainly possible. However, we should probably get all server owners on board with this idea and agree on the best time to do this since it would affect all servers globally.
+
+> Sure! While nothing is planned at the moment, this is certainly possible. However, we should probably get all server owners on board with this idea and agree on the best time to do this since it would affect all servers globally.
 </details>
 
 <details>
   <summary>Would it be possible for a website or bot to display the global progression data?</summary>
-  Yes. While a website or bot has not been made yet, I would love to see one developed! It would simply access the master server's API just like the mod does. If you would like to develop something like this, please feel free to reach out for details.
+
+> Yes. While a website or bot has not been made yet, I would love to see one developed! It would simply access the master server's API just like the mod does. If you would like to develop something like this, please feel free to reach out for details.
 </details>
 
 <details>
   <summary>Am I allowed to host my own private Global Progression master server?</summary>
-  Yes, you may, but ideally, it would benefit players most if they had the freedom to join any server with progression and pick up where they left off. This is only possible if there is one collection of progression data.
+
+> Yes, you may, but ideally, it would benefit players most if they had the freedom to join any server with progression and pick up where they left off. This is only possible if there is one collection of progression data.
 </details>
 
 # 👤 Player Info
