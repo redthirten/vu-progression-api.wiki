@@ -14,7 +14,7 @@ To have your server included in public Global Progression, you first need to obt
 > [!IMPORTANT]
 > Due to this being a fairly new system, there is not currently an automated way to apply for your required token. This will hopefully be added soon.\
 > \
-> For now, please join the Venice Unleashed [Discord server](https://discord.gg/dpJwaVZ) and privately message **Red-Thirten** with the following info:\
+> For now, please join the Venice Unleashed [Discord server](https://discord.gg/dpJwaVZ) and privately message **Red-Thirten** (`red_thirten`) with the following info:\
 > • Server owner's name (can be your name or your organization's name)\
 > • (Optional) Your preferred contact method (Discord, email, etc.)\
 > • Your server's GUID (can be found in the startup logs of your server, or by pressing `~` in VU after joining your server)\
@@ -111,7 +111,7 @@ I will try to reach out to server owners via their preferred contact method with
 
 # 👤 Player Info
 
-If you would like your Global Progression reset, or if you have an issue with your progression, please join the Venice Unleashed [Discord server](https://discord.gg/dpJwaVZ) and privately message **Red-Thirten** with your screen name and proof of account ownership. Hopefully this can somehow be more automated in the future.
+If you would like your Global Progression reset, or if you have an issue with your progression, please join the Venice Unleashed [Discord server](https://discord.gg/dpJwaVZ) and privately message **Red-Thirten** (`red_thirten`) with your screen name and proof of account ownership. Hopefully this can somehow be more automated in the future.
 
 > [!NOTE]
 > The only thing that is guaranteed to be consistent from server to server is your XP, kills, and vehicle score. Requirements for unlocks ***may be changed by server owners***, meaning you may have a piece of gear unlocked on one server but not the other.
