@@ -67,7 +67,7 @@ These rules exist solely to protect the integrity of player progression data, en
 <details>
   <summary>Will all my players' existing local progression on my server be reset if I join Global Progression?</summary>
 
-> No! (sort of) If a player joins your server and they do not have a record in the Global Progression database, the mod will default to loading their progression that is local to your server. Subsequently, when their progression saved, it will be added to the Global Progression database. However, if a player joins your server and their Global Progression data is farther ahead than your local progression data, your local data for that player will be discarded in favor of the more progressed data.
+> No! (sort of) If a player joins your server and they do not have a record in the Global Progression database, the mod will default to loading their progression that is local to your server. Subsequently, when their progression is saved, it will be added to the Global Progression database. However, if a player joins your server and their Global Progression data is farther ahead than your local progression data, your local data for that player will be discarded in favor of the more progressed data.
 </details>
 
 <details>
