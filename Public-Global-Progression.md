@@ -5,7 +5,7 @@ Global Progression is a way for all servers running the [vu-progression](https:/
 This wiki page covers information regarding the ***public master server*** that will facilitate this Global Progression system for (ideally) the majority of servers running this mod.
 
 - **If you are a server owner**, and you would like your server to be included in public Global Progression, please continue reading!
-- **If you are a player**, and you play on public progression servers, more info can be found under [Player Info](#player-info).
+- **If you are a player**, and you play on public progression servers, more info can be found under [Player Info](#-player-info).
 
 # 🔑 How to Join & Enable
 
@@ -18,7 +18,7 @@ To have your server included in public Global Progression, you first need to obt
 > • Server owner's name (can be your name or your organization's name)\
 > • (Optional) Your preferred contact method (Discord, email, etc.)\
 > • Your server's GUID (can be found in the startup logs of your server, or by pressing `~` in VU after joining your server)\
-> • Confirmation that you have read and understand the [Rules](#rules) below\
+> • Confirmation that you have read and understand the [Rules](#-rules) below\
 > \
 > I will typically be able to add your server and provide you with your token same-day, so don't hesitate to reach out!
 
@@ -47,7 +47,7 @@ If you are provided a Global Progression token, this means your server is a *tru
 
 These rules exist solely to protect the integrity of player progression data, ensuring fairness and consistency across the servers they play on. Having your server included in public Global Progression is a privilege, and access can be permanently revoked at any time if these rules are not followed. Luckily, these rules are not hard to follow 😉
 
-1. **Do not** modify the vu-progression mod's code **in any way** (except config files; see [FAQ](#faq) for details).
+1. **Do not** modify the vu-progression mod's code **in any way** (except config files; see [FAQ](#-faq) for details).
 2. **Do not** modify your `mod.db` file.
 3. **Do not** attempt to manually modify the progression data of any player in the Global Progression database in any way.
 4. If you are running **fun-bots** on your server, do not adjust their difficulty in a way that would allow players to earn a higher than average score (if unsure, the default settings of fun-bots are safe).
