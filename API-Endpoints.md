@@ -1,5 +1,5 @@
 <a name="top"></a>
-# vu-progression-api v0.1.4
+# vu-progression-api v1.0.0
 
 External API server for collecting and providing global player progression data for Venice Unleashed&#39;s vu-progression mod. All responses and bodies are formatted as JSON.
 
